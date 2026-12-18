@@ -1,6 +1,6 @@
 # box
 
-A rootless Linux runner for **trusted commands and images**, not a sandbox for hostile code. Build and run from this directory; neither Docker nor `docker.sh` is needed.
+A rootless Linux runner for **trusted commands and images**, not a sandbox for hostile code. Build and run from this directory;
 
 ```sh
 cargo build --locked
