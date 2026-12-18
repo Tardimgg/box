@@ -63,7 +63,7 @@ impl Stage {
             );
             return Ok(());
         };
-        let path = home.join(".local/share/docker.sh/volumes");
+        let path = home.join(".local/share/box/volumes");
         if let Ok(physical) = fs::canonicalize(&path) {
             self.excluded.push(physical);
         }

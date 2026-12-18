@@ -1,6 +1,6 @@
 # box
 
-A rootless Linux runner for **trusted commands and images**, not a sandbox for hostile code. Build and run from this directory; neither Docker nor `docker.sh` is needed.
+A rootless Linux runner for **trusted commands and images**, not a sandbox for hostile code. Build and run from this directory.
 
 ```sh
 cargo build --locked
@@ -13,7 +13,7 @@ The host supervisor creates private user, PID, mount, IPC, network and UTS names
 
 Without an explicit destination, `--copy SRC` places the file or directory at `/root/<basename>`.
 
-The current directory is never copied implicitly. Copy destinations must be free. Copies and volume mount points cannot overlap, traverse symlinks, or target `/proc` or `/dev`. Links inside copied directories stay links. Volumes persist under `~/.local/share/docker.sh/volumes/`, shared with the Bash runner. Other writes are discarded. The supervisor returns the guest's exit status; HUP, INT and TERM tear down the guest and return 129, 130 and 143 respectively. Killing the supervisor with SIGKILL can leave its private `/var/tmp/box.*` directory on disk.
+The current directory is never copied implicitly. Copy destinations must be free. Copies and volume mount points cannot overlap, traverse symlinks, or target `/proc` or `/dev`. Links inside copied directories stay links. Volumes persist under `~/.local/share/box/volumes/`, shared with the Bash runner. Other writes are discarded. The supervisor returns the guest's exit status; HUP, INT and TERM tear down the guest and return 129, 130 and 143 respectively. Killing the supervisor with SIGKILL can leave its private `/var/tmp/box.*` directory on disk.
 
 ## Host requirements
 

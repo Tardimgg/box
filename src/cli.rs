@@ -22,7 +22,7 @@ Run a trusted command as PID 1 in an ephemeral rootless Linux container.\n\
   --publish HOST:GUEST[/tcp]  Forward TCP from 127.0.0.1 (slirp only; repeatable)\n\
   --rootfs DIR             Overlay an image containing /bin/sh instead of host system dirs\n\
   --copy SRC[:/DEST]       Copy to a free path (default /root/basename; repeatable)\n\
-  --volume NAME:/DEST      Bind a persistent ~/.local/share/docker.sh/volumes/NAME\n\
+  --volume NAME:/DEST      Bind a persistent ~/.local/share/box/volumes/NAME\n\
 Commands start in /root (HOME). The host working directory is not copied. Layers live in /var/tmp.";
 
 #[derive(Debug)]
