@@ -1,0 +1,9 @@
+[package]
+name = "box"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+nix = { version = "0.31", features = ["fs", "mount", "poll", "process", "sched", "signal", "user", "hostname"] }
+serde_json = "1"
